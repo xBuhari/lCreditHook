@@ -1,0 +1,77 @@
+prefix: "&6LCredit&8 &r"
+
+messages:
+  no-permission: "&c✖ &7Bu komutu kullanmak için yetkiniz yok!"
+  invalid-amount: "&c✖ &7Geçerli bir miktar girin!"
+  amount-must-positive: "&c✖ &7Miktar 0'dan büyük olmalıdır!"
+  amount-must-non-negative: "&c✖ &7Miktar 0'dan küçük olamaz!"
+  player-not-found: "&c✖ &7Oyuncu bulunamadı!"
+  database-error: "&c✖ &7Veritabanı bağlantı hatası! Lütfen daha sonra tekrar deneyin."
+  insufficient-balance: |
+    &c✖ &7%player% adlı oyuncunun kredisi yetersiz!
+    &7Mevcut kredi: &e%credit%
+  
+  credit-added: |
+    &a✓ &7%player% adlı oyuncuya &e%amount% &7kredi eklendi.
+  credit-removed: |
+    &a✓ &7%player% adlı oyuncudan &e%amount% &7kredi çıkarıldı.
+  credit-set: |
+    &a✓ &7%player% adlı oyuncunun kredisi &e%amount% &7olarak ayarlandı.
+  credit-view-own: |
+    &6💰 &eKrediniz
+    &7Kredi: &e%credit%
+  credit-view-other: |
+    &6💰 &e%player% &7Kredisi
+    &7Kredi: &e%credit%
+  
+  player-notification-add: |
+    &a✓ &7Hesabınıza &e%amount% &7kredi eklendi.
+    &7Yeni krediniz: &e%credit%
+  player-notification-remove: |
+    &c✖ &7Hesabınızdan &e%amount% &7kredi çıkarıldı.
+    &7Yeni krediniz: &e%credit%
+  player-notification-set: |
+    &e⚙ &7Krediniz &e%amount% &7olarak ayarlandı.
+  
+  error-add: "&c✖ &7Kredi eklenirken bir hata oluştu!"
+  error-remove: "&c✖ &7Kredi çıkarılırken bir hata oluştu!"
+  error-set: "&c✖ &7Kredi ayarlanırken bir hata oluştu!"
+  reload-success: "&a✓ &7Yapılandırma yeniden yüklendi."
+  reload-failed: "&c✖ &7Yeniden yükleme başarısız! Konsolu kontrol edin."
+
+  invalid-page: "&c✖ &7Geçerli bir sayfa numarası girin!"
+  history-empty: "&7%player% adlı oyuncunun kredi geçmişi bulunamadı."
+  history-invalid-page: "&c✖ &7Geçersiz sayfa! Toplam sayfa sayısı: &e%pages%"
+  history-header: "&6📜 &e%player% &7Kredi Geçmişi &8(&7Sayfa &e%page%&8/&e%totalPages%&8)"
+  history-entry: "&8- &7%type%: %color%%amount% &7| &8%date%"
+  history-entry-with-player: "&8- &7%type%: %color%%amount% &7(&7%otherPlayer%&7) | &8%date%"
+  history-next-page: "&7Sonraki sayfa için: &e%command%"
+  
+  history-soon: "&e⚠ &7Kredi geçmişi özelliği yakında eklenecek!"
+  history-type-add: "Eklendi"
+  history-type-remove: "Çıkarıldı"
+  history-type-set: "Ayarlandı"
+  history-other-system: "Sistem"
+
+  usage:
+    main: |
+      &6💰 &elCredit Komutları
+      &e/lcredit add &7<oyuncu> <miktar> &8- &7Oyuncuya kredi ekle
+      &e/lcredit remove &7<oyuncu> <miktar> &8- &7Oyuncudan kredi çıkar
+      &e/lcredit set &7<oyuncu> <miktar> &8- &7Oyuncunun kredisini ayarla
+      &e/lcredit view &7[oyuncu] &8- &7Krediyi görüntüle
+      &e/lcredit history &7<oyuncu> &8- &7Kredi geçmişini görüntüle
+      &e/lcredit reload &8- &7Yapılandırmayı yeniden yükle
+      &e/lcredit help &8- &7Yardım menüsünü göster
+    add: "&c✖ &7Kullanım: &e/lcredit add &7<oyuncu> <miktar>"
+    remove: "&c✖ &7Kullanım: &e/lcredit remove &7<oyuncu> <miktar>"
+    set: "&c✖ &7Kullanım: &e/lcredit set &7<oyuncu> <miktar>"
+    view: "&c✖ &7Kullanım: &e/lcredit view &7[oyuncu]"
+    history: "&c✖ &7Kullanım: &e/lcredit history &7<oyuncu> [sayfa]"
+    reload: "&c✖ &7Kullanım: &e/lcredit reload"
+  
+  help:
+    header: "&6📚 &elCredit Yardım"
+    description: |
+      &7Bu komutlar ile oyuncuların kredilerini yönetebilirsiniz.
+      &7Tüm komutlar için &ecredit.admin &7yetkisi gereklidir.

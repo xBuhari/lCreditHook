@@ -1,0 +1,74 @@
+credits-mysql:
+  host: "127.0.0.1"
+  port: 3306
+  database: "credits_db"
+  user: "root"
+  password: ""
+
+  table: "Accounts"
+  id-column: "id"
+  user-column: "username"
+  realname-column: "realname"
+  credit-column: "credit"
+
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 5
+    connection-timeout: 30000
+    idle-timeout: 600000
+    max-lifetime: 1800000
+    leak-detection-threshold: 60000
+    pool-name: "CreditPool"
+
+  timezone: "Europe/Istanbul"
+  use-ssl: false
+  character-encoding: "utf8"
+
+logging:
+  enabled: true
+  history-table: "CreditHistory"
+  log-add: true
+  log-remove: true
+  log-set: true
+  log-admin-actions: true
+  columns:
+    account-id: "accountID"
+    other-account-id: "otherAccountID"
+    type: "type"
+    price: "price"
+    creation-date: "creationDate"
+
+store:
+  orders-table: "Orders"
+  order-products-table: "OrderProducts"
+  products-table: "Products"
+  orders:
+    id: "id"
+    account-id: "accountID"
+    coupon: "coupon"
+    total: "total"
+    discount: "discount"
+    subtotal: "subtotal"
+    tax: "tax"
+    gateway-fee: "gatewayFee"
+    payment-id: "paymentID"
+    payment-api: "paymentAPI"
+    status: "status"
+    type: "type"
+    credit: "credit"
+    earnings: "earnings"
+    cashback: "cashback"
+    creation-date: "creationDate"
+  order-products:
+    order-id: "orderID"
+    product-id: "productID"
+    quantity: "quantity"
+    unit-price: "unitPrice"
+  products:
+    id: "id"
+    name: "name"
+
+cache:
+  enabled: true
+  expiration-minutes: 5
+  cleanup-interval-seconds: 60

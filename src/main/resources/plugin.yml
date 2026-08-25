@@ -1,0 +1,23 @@
+name: lCreditHook
+version: '1.0-SNAPSHOT'
+main: com.mbuharigkz.www.lch.LCreditHook
+api-version: '1.16'
+author: mbuharigkz
+description: LeaderOS kredi yönetim motoru (Spigot/Folia)
+folia-supported: true
+softdepend: [PlaceholderAPI]
+
+commands:
+  lcredit:
+    description: Credit management command
+    usage: /lcredit <add|remove|set|view|history|reload|help> [arguments]
+    permission: credit.admin
+    aliases: [lcredits, lcr]
+
+permissions:
+  credit.admin:
+    description: Allows access to credit management commands
+    default: op
+  credit.view:
+    description: Allows viewing own credit balance
+    default: true
