@@ -128,8 +128,8 @@ public class CreditMySQL {
         int maxPoolSize = poolConfig != null ? poolConfig.getInt("maximum-pool-size", 10) : 10;
         int minIdle = poolConfig != null ? poolConfig.getInt("minimum-idle", 5) : 5;
         long connectionTimeout = poolConfig != null ? poolConfig.getLong("connection-timeout", 30000) : 30000;
-        long idleTimeout = poolConfig != null ? poolConfig.getLong("idle-timeout", 600000) : 600000;
-        long maxLifetime = poolConfig != null ? poolConfig.getLong("max-lifetime", 1800000) : 1800000;
+        long idleTimeout = poolConfig != null ? poolConfig.getLong("idle-timeout", 300000) : 300000;
+        long maxLifetime = poolConfig != null ? poolConfig.getLong("max-lifetime", 540000) : 540000;
         long leakThreshold = poolConfig != null ? poolConfig.getLong("leak-detection-threshold", 60000) : 60000;
         String poolName = poolConfig != null ? poolConfig.getString("pool-name", "CreditPool") : "CreditPool";
 
